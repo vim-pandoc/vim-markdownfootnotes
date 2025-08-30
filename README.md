@@ -108,5 +108,5 @@ previous type, then the counter will not be restarted.
 
 [1]: https://github.com/vim-pandoc/vim-markdownfootnotes/
 [2]: http://www.vim.org/scripts/script.php?script_id=431
-[3]: http://www.nickcoleman.org/blog/index.cgi?post=footnotevim%21201102211201%21programming
+[3]: https://web.archive.org/web/20141121194652/http://www.nickcoleman.org/blog/index.cgi?post=footnotevim%21201102211201%21programming
 [5]: https://raw.github.com/vim-pandoc/vim-markdownfootnotes/master/assets/footnotes.png
